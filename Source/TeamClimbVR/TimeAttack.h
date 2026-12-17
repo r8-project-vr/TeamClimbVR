@@ -25,7 +25,7 @@ public:
 
     //制限時間
     UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "TimeAttack")
-    float TimeLimit = 180.0f;
+    float TimeLimit = 10.0f;
 
     //残り時間
     UPROPERTY(BlueprintReadOnly, Category = "TimeAttack")
